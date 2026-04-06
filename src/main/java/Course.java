@@ -1,0 +1,7 @@
+public class Course {
+
+    int courseId;
+    String courseName;
+    String instructor;
+
+}
